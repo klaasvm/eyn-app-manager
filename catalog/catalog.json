@@ -334,6 +334,22 @@
       "cert": "f44cd83364cd45a6d631ff7f3d3ca10373e03ee4296a6f5cdf73573628b5c7fb",
       "releases": [
         {
+          "version": "0.10.0",
+          "code": 1000,
+          "tag": "discipline-v0.10.0",
+          "from": 1798292376831,
+          "published": 1798292406613,
+          "notes": "## What's Changed\n* Discipline 0.10: around the world, the lock, food, skin, posture and planner by @klaasvm in https://github.com/everythingyouneed-dev/discipline/pull/2",
+          "minSdk": 26,
+          "lock": "p-7c0a3e1ebf17",
+          "file": {
+            "name": "Discipline-0.10.0.apk",
+            "url": "",
+            "size": 13713726,
+            "sha256": "ea3ecdd6a2e314f5327868b60f01f4fcb29682b637b493a9a91ef9dafefaeb34"
+          }
+        },
+        {
           "version": "0.9.0",
           "code": 900,
           "tag": "discipline-v0.9.0",
